@@ -1,0 +1,2 @@
+SHOP_NAME = "AgriMart Pakistan"
+WHATSAPP  = "923001234567"
